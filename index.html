@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Kviz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Matematički Kviz</h1>
+        <div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+</div>
+        <div id="question"></div>
+        <div id="answers"></div>
+        <div class="timer-circle">
+    <svg>
+        <circle cx="30" cy="30" r="28"></circle>
+        <circle id="progress-ring" cx="30" cy="30" r="28"></circle>
+    </svg>
+    <div class="time-text" id="time">10</div>
+</div>
+        <button id="next" disabled>Sledeće</button>
+        <div id="results"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
